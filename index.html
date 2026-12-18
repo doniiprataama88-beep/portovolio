@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doni Pratama | Portofolio RPL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+ <a href="#beranda" class="logo"><i>&lt;/&gt;</i><span>Doni<b>.dev</b></span></a>
+ <div class="links" id="links">
+  <a href="#tentang" data-v="beranda">Tentang</a>
+  <a href="#keahlian" data-v="beranda">Keahlian</a>
+  <a href="#proyek" data-v="beranda">Proyek</a>
+  <a href="#pendidikan" data-v="beranda">Pendidikan</a>
+  <a href="#prestasi" data-v="prestasi">Prestasi</a>
+  <a href="#hobi" data-v="hobi">Hobi</a>
+  <a href="#kontak" data-v="beranda">Kontak</a>
+ </div>
+ <a href="#kontak" class="btn btn-dark nav-cta">✈ Hubungi Saya</a>
+ <button class="menu" id="menu" aria-label="Buka menu">☰</button>
+</nav></div></header>
+
+<main>
+<!-- ================= BERANDA ================= -->
+<div class="view on" id="v-beranda">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="badge">● Terbuka untuk PKL &amp; magang</span>
+  <h1>Halo, saya <span class="grad">Doni Pratama</span></h1>
+  <p class="sub">Siswa Rekayasa Perangkat Lunak (RPL) · SMK Muhammadiyah 1 Bantul</p>
+  <p class="d">Saya membangun aplikasi web yang rapi, responsif, dan mudah digunakan. Fokus pada front-end dengan pemahaman back-end dan basis data.</p>
+  <div class="row">
+   <a href="#proyek" class="btn btn-teal">▣ Lihat Proyek</a>
+   <a href="#" class="btn btn-ghost">⬇ Unduh CV</a>
+  </div>
+  <div class="soc"><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="#">in</a><a href="https://www.instagram.com/donipratama180" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="#">@</a></div>
+ </div>
+ <div class="photo">
+  <div class="frame">
+    <img src="doni111.jpeg" alt="doni111" style="width:100%;height:auto;border-radius:50%;">
+
+   <!-- Ganti SVG ini dengan: <img src="foto.jpg" alt="Foto Doni Pratama"> -->
+   <svg viewBox="0 0 100 100" aria-label="Foto profil"><circle cx="50" cy="38" r="18" fill="#94a3b8"/><path d="M14 100c0-24 16-36 36-36s36 12 36 36z" fill="#94a3b8"/></svg>
+  </div>
+  <div class="float f1"><small>Sertifikasi</small><b>4 Sertifikat</b></div>
+  <div class="float f2"><small>Proyek</small><b>12 Proyek</b></div>
+ </div>
+</div></div>
+
+<div class="stats"><div class="wrap">
+ <div class="stat"><b>3.85</b><span>IPK Semester Terakhir</span></div>
+ <div class="stat"><b>12</b><span>Proyek Dibuat</span></div>
+ <div class="stat"><b>6</b><span>Prestasi &amp; Lomba</span></div>
+ <div class="stat"><b>4</b><span>Sertifikasi Kompetensi</span></div>
+</div></div>
+
+<section id="tentang"><div class="wrap about">
+ <div>
+  <div class="eyebrow">Tentang saya</div>
+  <h2>Siswa yang suka memecahkan masalah lewat kode</h2>
+  <p>Saya Doni, siswa kelas XII jurusan Rekayasa Perangkat Lunak. Sejak kelas X saya belajar membuat program, merancang data, dan membangun antarmuka web. Saya percaya kode yang baik itu mudah dibaca, mudah dirawat, dan memberi pengalaman yang menyenangkan bagi penggunanya.</p>
+  <p>Saya aktif di ekstrakurikuler coding club dan sering mengikuti lomba hackathon tingkat kabupaten maupun provinsi.</p>
+  <div class="info">
+   <div class="card"><small>Lokasi</small>Bantul, DI Yogyakarta</div>
+   <div class="card"><small>Sekolah</small>SMK Muhammadiyah 1 Bantul · Kelas XII</div>
+   <div class="card"><small>Email</small>doniiprataama88@gmail.com.com</div>
+   <div class="card"><small>GitHub</small>github.com/doniiprataama88-beep</div>
+  </div>
+ </div>
+ <pre><span class="p">const</span> doni = {
+  <span class="k">nama</span>: <span class="s">"Doni Pratama"</span>,
+  <span class="k">jurusan</span>: <span class="s">"RPL"</span>,
+  <span class="k">sekolah</span>: <span class="s">"SMK Muh 1 Bantul"</span>,
+  <span class="k">kota</span>: <span class="s">"Bantul"</span>,
+  <span class="k">fokus</span>: [<span class="s">"Frontend"</span>, <span class="s">"UI/UX"</span>],
+  <span class="k">status</span>: <span class="s">"Open to PKL"</span>,
+};</pre>
+</div></section>
+
+<section id="keahlian" class="white"><div class="wrap center">
+ <div class="eyebrow">Keahlian</div>
+ <h2>Teknologi yang saya kuasai</h2>
+ <p class="lv">Tingkat kemahiran: <b>Mahir</b> · <b>Menengah</b> · <b>Dasar</b></p>
+ <div class="grid3" style="text-align:left">
+  <div class="card skill"><h3>Front-End</h3>
+   <div class="sk">HTML &amp; CSS<span class="tag mahir">Mahir</span></div>
+   <div class="sk">JavaScript<span class="tag menengah">Menengah</span></div>
+   <div class="sk">React<span class="tag menengah">Menengah</span></div></div>
+  <div class="card skill"><h3>Back-End &amp; Database</h3>
+   <div class="sk">PHP &amp; Laravel<span class="tag menengah">Menengah</span></div>
+   <div class="sk">MySQL<span class="tag menengah">Menengah</span></div>
+   <div class="sk">Node.js<span class="tag dasar">Dasar</span></div></div>
+  <div class="card skill"><h3>Tools &amp; Workflow</h3>
+   <div class="sk">Git &amp; GitHub<span class="tag mahir">Mahir</span></div>
+   <div class="sk">Figma<span class="tag menengah">Menengah</span></div>
+   <div class="sk">Docker<span class="tag dasar">Dasar</span></div></div>
+ </div>
+</div></section>
+
+<section id="proyek"><div class="wrap">
+ <div class="head"><div><div class="eyebrow">Proyek</div><h2>Karya pilihan</h2></div><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener">Lihat semua di GitHub →</a></div>
+ <div class="grid3">
+  <div class="card proj">
+   <div class="thumb"><i class="w"></i><i></i><i></i><i></i><i></i><i></i></div>
+   <h3>Toko Online Kantin Sekolah</h3><span class="pill">Tim · 3 orang (Frontend)</span>
+   <p><b>Masalah:</b> antrean kantin panjang saat istirahat.</p>
+   <p><b>Solusi:</b> pesan dan bayar dari ponsel, lalu ambil di jam yang dipilih.</p>
+   <div class="tech"><span>React</span><span>Tailwind CSS</span><span>Node.js</span><span>MySQL</span></div>
+   <div class="row"><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-teal">Demo</a><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-line">GitHub</a></div>
+  </div>
+  <div class="card proj">
+   <div class="thumb"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <h3>Sistem Presensi Siswa</h3><span class="pill g">Individu</span>
+   <p><b>Masalah:</b> presensi manual memakan waktu dan rawan salah catat.</p>
+   <p><b>Solusi:</b> presensi via QR code dengan laporan otomatis.</p>
+   <div class="tech"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span><span>Docker</span></div>
+   <div class="row"><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-teal">Demo</a><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-line">GitHub</a></div>
+  </div>
+  <div class="card proj">
+   <div class="thumb"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <h3>Dashboard Keuangan OSIS</h3><span class="pill g">Individu</span>
+   <p><b>Masalah:</b> laporan kas OSIS sulit dipantau dan dipertanggungjawabkan.</p>
+   <p><b>Solusi:</b> grafik pemasukan dan pengeluaran real-time dengan ekspor laporan.</p>
+   <div class="tech"><span>JavaScript</span><span>Chart.js</span><span>Firebase</span></div>
+   <div class="row"><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-teal">Demo</a><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener" class="btn btn-line">GitHub</a></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="pendidikan" class="white"><div class="wrap two">
+ <div><div class="eyebrow">Pendidikan</div><h2>Riwayat pendidikan</h2>
+  <div class="tl">
+   <div><small>2022 - Sekarang</small><h4>SMK Muhammadiyah 1 Bantul</h4><em>Jurusan Rekayasa Perangkat Lunak (RPL) · Kelas XII</em><p>Rata-rata nilai produktif 88. Ketua Coding Club periode 2023/2024.</p></div>
+   <div><small>2019 - 2022</small><h4>SMP Negeri di Bantul</h4><em>Sekolah Menengah Pertama</em><p>Juara 2 Lomba Informatika tingkat kabupaten.</p></div>
+  </div></div>
+ <div><div class="eyebrow">Pengalaman</div><h2>Magang &amp; organisasi</h2>
+  <div class="tl">
+   <div><small>Juli - Agustus 2024</small><h4>Front-End Developer Intern</h4><em>Perusahaan Digital Lokal · Bantul</em><p>Membuat komponen antarmuka dan memperbaiki responsivitas halaman admin.</p></div>
+   <div><small>2023 - Sekarang</small><h4>Ketua Coding Club SMK Muh 1 Bantul</h4><em>Ekstrakurikuler Teknologi</em><p>Mengadakan workshop HTML, Git, dan dasar pemrograman untuk siswa kelas X.</p></div>
+  </div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="eyebrow">Sertifikasi</div><h2>Sertifikat &amp; kompetensi</h2>
+ <div class="grid4">
+  <div class="card cert"><span class="ic">⚛</span><div><h4>React Fundamentals</h4><small>Dicoding · 2024</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#ccfbf1">🗄</span><div><h4>Database Design</h4><small>Coursera · 2023</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#ffedd5">◆</span><div><h4>Git &amp; GitHub Essentials</h4><small>GitHub Learning Lab · 2023</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#dcfce7">🛡</span><div><h4>Dasar Keamanan Siber</h4><small>Cisco Networking Academy · 2024</small></div></div>
+ </div>
+</div></section>
+
+<section class="white" style="padding:44px 0"><div class="wrap head" style="align-items:center">
+ <div><div class="eyebrow">Hobi &amp; minat</div><h2 style="margin:0">Di luar kode</h2></div>
+ <div class="chips"><span class="chip">MENDAKI GUNUNG</span><span class="chip">🎮 Kompe di VALO,ML,PUBG &amp; UI</span><span class="chip">🚀SPACEMEN</span><span class="chip">👊beladiri</span></div>
+</div></section>
+
+<section id="kontak"><div class="wrap"><div class="contact">
+ <div>
+  <div class="eyebrow">Kontak</div><h2 style="margin-bottom:14px">Mari berkolaborasi</h2>
+  <p>Tertarik dengan kandidat PKL, proyek, atau ingin berdiskusi tentang teknologi? Silakan hubungi melalui email atau kirim pesan.</p>
+  <ul><li>✉ doniiprataama88@gmail.com</li><li>⌥ github.com/doniiprataama88-beep</li><li>⌖ Bantul, DI Yogyakarta</li></ul>
+ </div>
+ <form id="form">
+  <input placeholder="Nama Anda" aria-label="Nama Anda" required>
+  <input type="email" placeholder="Email Anda" aria-label="Email Anda" required>
+  <input class="full" placeholder="Subjek (mis. Tawaran PKL)" aria-label="Subjek">
+  <textarea class="full" placeholder="Pesan Anda" aria-label="Pesan Anda" required></textarea>
+  <button class="btn btn-dark full" style="justify-content:center">✈ Kirim Pesan</button>
+  <div id="ok" role="status"></div>
+ </form>
+</div></div></section>
+</div>
+
+<!-- ================= PRESTASI ================= -->
+<div class="view" id="v-prestasi">
+<div class="sub-hero big"><div class="wrap">
+ <div class="crumb">Beranda › <b>Prestasi &amp; Pencapaian</b></div>
+ <h1>Prestasi &amp; <span class="grad">Pencapaian</span></h1>
+ <p>Perjalanan saya dari siswa yang baru belajar kode hingga meraih juara di berbagai lomba teknologi, sertifikasi kompetensi, dan kontribusi di organisasi.</p>
+</div></div>
+<div class="ach-stats"><div class="wrap">
+ <div class="card"><span class="ic" style="background:#fef3c7">🏆</span><b>6</b><span>Total Prestasi &amp; Lomba</span></div>
+ <div class="card"><span class="ic">🏅</span><b>3</b><span>Lomba Tingkat Kabupaten &amp; Provinsi</span></div>
+ <div class="card"><span class="ic" style="background:#ccfbf1">✺</span><b>4</b><span>Sertifikat Kompetensi</span></div>
+ <div class="card"><span class="ic" style="background:#fee2e2">★</span><b>3.85</b><span>IPK Semester Terakhir</span></div>
+</div></div>
+<div class="wrap">
+ <div class="featured">
+  <div>
+   <span class="badge">♛ Prestasi unggulan</span>
+   <h3>Juara 1 Hackathon Kabupaten Bantul 2024</h3>
+   <p>Mengembangkan aplikasi layanan publik berbasis web dalam 48 jam bersama tim beranggotakan tiga orang. Solusi kami fokus pada pelaporan kebersihan lingkungan dengan dashboard real-time untuk dinas terkait.</p>
+   <div class="tech" style="margin-top:18px"><span style="background:rgba(255,255,255,.08);color:#e2e8f0">Dinas Pendidikan Bantul</span><span style="background:rgba(255,255,255,.08);color:#e2e8f0">Tim 3 Orang</span><span style="background:rgba(255,255,255,.08);color:#e2e8f0">React · Laravel</span></div>
+  </div>
+  <div><div class="trophy">🏆</div><small>Juara 1 dari 24 tim</small></div>
+ </div>
+
+ <div class="head" style="margin-top:64px;flex-wrap:wrap;gap:12px;align-items:end">
+  <div><div class="eyebrow">Riwayat</div><h2 style="margin:0">Linimasa pencapaian</h2></div>
+  <div class="filters" id="filters">
+   <button class="on" data-f="all">Semua</button><button data-f="akademik">Akademik</button><button data-f="coding">Lomba Coding</button><button data-f="sertifikasi">Sertifikasi</button><button data-f="organisasi">Organisasi</button>
+  </div>
+ </div>
+ <div class="tline" id="tline">
+  <div class="item" data-c="coding" style="--c:#f59e0b"><div class="card"><div class="meta"><span>2024</span><span class="lvl">Kabupaten</span></div><h4>Juara 1 Hackathon Kabupaten Bantul</h4><small>Dinas Pendidikan Bantul</small><p>Membangun dashboard pelaporan layanan publik dalam 48 jam bersama tim.</p></div></div>
+  <div class="item" data-c="coding" style="--c:#3b82f6"><div class="card"><div class="meta"><span>2024</span><span style="background:#dbeafe;color:#1d4ed8">Provinsi</span></div><h4>Harapan 2 Lomba Web Design DIY</h4><small>Disdikpora DI Yogyakarta</small><p>Merancang situs profil sekolah dengan fokus pada aksesibilitas dan responsivitas.</p></div></div>
+  <div class="item" data-c="akademik" style="--c:#14b8a6"><div class="card"><div class="meta"><span>2023</span><span>Sekolah</span></div><h4>Peringkat 3 Paralel Kelas X</h4><small>SMK Muhammadiyah 1 Bantul</small><p>Meraih peringkat tiga besar dengan nilai rata-rata produktif tertinggi di jurusan RPL.</p></div></div>
+  <div class="item" data-c="sertifikasi" style="--c:#22c55e"><div class="card"><div class="meta"><span>2024</span><span style="background:#dcfce7;color:#15803d">Nasional</span></div><h4>Sertifikat Kompetensi Web Developer</h4><small>BNSP</small><p>Lulus uji kompetensi pengembangan web tingkat dasar sesuai standar nasional.</p></div></div>
+  <div class="item" data-c="organisasi" style="--c:#8b5cf6"><div class="card"><div class="meta"><span>2023 - 2024</span><span>Sekolah</span></div><h4>Ketua Coding Club SMK Muh 1 Bantul</h4><small>Ekstrakurikuler Teknologi</small><p>Memimpin 40 anggota dan mengadakan 6 workshop HTML, Git, dan dasar pemrograman.</p></div></div>
+  <div class="item" data-c="coding" style="--c:#f59e0b"><div class="card"><div class="meta"><span>2023</span><span class="lvl">Kabupaten</span></div><h4>Juara 2 Lomba Informatika Tingkat Kabupaten</h4><small>Dinas Pendidikan Bantul</small><p>Menyelesaikan soal algoritma dan pemrograman dasar dalam waktu terbatas.</p></div></div>
+ </div>
+</div>
+<section><div class="wrap">
+ <div class="eyebrow">Sertifikat</div><h2>Sertifikat &amp; kompetensi</h2>
+ <div class="grid4">
+  <div class="card cert"><span class="ic">⚛</span><div><h4>React Fundamentals</h4><small>Dicoding · 2024</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#ccfbf1">🗄</span><div><h4>Database Design</h4><small>Coursera · 2023</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#ffedd5">◆</span><div><h4>Git &amp; GitHub Essentials</h4><small>GitHub Learning Lab · 2023</small></div></div>
+  <div class="card cert"><span class="ic" style="background:#dcfce7">🛡</span><div><h4>Dasar Keamanan Siber</h4><small>Cisco Networking Academy · 2024</small></div></div>
+ </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta">
+ <div><h3>Tertarik bekerja sama?</h3><p>Lihat proyek saya atau hubungi langsung untuk peluang magang dan kolaborasi.</p></div>
+ <div class="row"><a href="#proyek" class="btn btn-white">Lihat Proyek</a><a href="#kontak" class="btn btn-dark">Hubungi Saya</a></div>
+</div></div></section>
+</div>
+
+<!-- ================= HOBI ================= -->
+<div class="view" id="v-hobi">
+<div class="sub-hero"><div class="wrap">
+ <div class="crumb">Beranda › <b>Hobi &amp; Minat</b></div>
+ <h1>Hobi &amp; <span class="gt">Minat</span></h1>
+ <p>Di luar kode, saya menjaga keseimbangan lewat olahraga dan kreativitas visual. Keduanya ikut membentuk cara saya bekerja dalam tim dan merancang antarmuka.</p>
+</div></div>
+<section><div class="wrap">
+ <div class="eyebrow">Hobi utama</div><h2>Kegiatan rutin</h2>
+ <div class="grid4 hobi4">
+  <div class="card"><span class="ic" style="background:#ccfbf1">⛰️</span><h3>mendaki gunung</h3><p>mendaki gunung setiap tahun sekali</p></div>
+  <div class="card"><span class="ic">🎮</span><h3> GAMING &amp; UI</h3><p>KOMPE di game game seperti VALO,PUBG,DAN ML</p></div>
+  <div class="card"><span class="ic" style="background:#fef3c7">👊</span><h3>BELADIRI</h3><p>Mencari lawan tanding yg setara.</p></div>
+  <div class="card"><span class="ic" style="background:#fee2e2">📷</span><h3>Fotografi</h3><p>Memotret suasana Bantul, dengan fokus pada komposisi dan cahaya.</p></div>
+ </div>
+</div></section>
+<section class="white"><div class="wrap">
+ <div class="eyebrow">Minat teknologi</div><h2>Topik yang sedang dipelajari</h2>
+ <p class="lv">Tingkat kemahiran: <b>Mahir</b> · <b>Menengah</b> · <b>Dasar</b></p>
+ <div class="grid3">
+  <div class="card topic">Open Source &amp; GitHub<span class="tag menengah">Menengah</span></div>
+  <div class="card topic">Animasi UI (Framer Motion)<span class="tag menengah">Menengah</span></div>
+  <div class="card topic">Pengembangan Game (Godot)<span class="tag menengah">Menengah</span></div>
+  <div class="card topic">Dasar Artificial Intelligence<span class="tag dasar">Dasar</span></div>
+  <div class="card topic">Internet of Things (Arduino)<span class="tag dasar">Dasar</span></div>
+  <div class="card topic">Dasar Keamanan Siber<span class="tag dasar">Dasar</span></div>
+ </div>
+</div></section>
+<section><div class="wrap"><div class="cta dark">
+ <div><h3>Tertarik berdiskusi tentang teknologi?</h3><p style="color:#94a3b8">Hubungi saya untuk kolaborasi proyek atau peluang PKL.</p></div>
+ <a href="#kontak" class="btn btn-teal">✈ Hubungi Saya</a>
+</div></div></section>
+</div>
+</main>
+
+<footer><div class="wrap"><span>© 2025 Doni Pratama. Portofolio RPL.</span><span><a href="https://github.com/doniiprataama88-beep" target="_blank" rel="noopener">GitHub</a> · LinkedIn · <a href="https://www.instagram.com/donipratama180" target="_blank" rel="noopener">Instagram</a></span></div></footer>
+
+<script>
+(function(){
+  var views={beranda:1,prestasi:1,hobi:1};
+  var links=document.querySelectorAll('#links a');
+  function route(){
+    var h=location.hash.slice(1)||'beranda';
+    var v=views[h]?h:'beranda';
+    document.querySelectorAll('.view').forEach(function(e){e.classList.toggle('on',e.id==='v-'+v)});
+    links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h&&(h==='prestasi'||h==='hobi'))});
+    document.getElementById('links').classList.remove('open');
+    if(views[h]){window.scrollTo(0,0)}
+    else{setTimeout(function(){var t=document.getElementById(h);if(t)t.scrollIntoView()},0)}
+  }
+  window.addEventListener('hashchange',route);route();
+  document.getElementById('menu').onclick=function(){document.getElementById('links').classList.toggle('open')};
+  document.getElementById('filters').onclick=function(e){
+    var f=e.target.dataset.f;if(!f)return;
+    this.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b===e.target)});
+    document.querySelectorAll('#tline .item').forEach(function(i){i.style.display=(f==='all'||i.dataset.c===f)?'':'none'});
+  };
+  document.getElementById('form').onsubmit=function(e){
+    e.preventDefault();
+    document.getElementById('ok').textContent='Pesan terkirim. Terima kasih, saya akan membalas secepatnya.';
+    this.reset();
+  };
+})();
+</script>
+</body>
+</html>
